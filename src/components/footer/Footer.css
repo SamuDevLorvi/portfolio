@@ -1,0 +1,129 @@
+.footer {
+     position: relative;
+     background: #191919;
+     color: white;
+
+     padding: 34px 64px;
+
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     gap: 32px;
+}
+
+.footer__brand {
+     display: flex;
+     align-items: center;
+     gap: 16px;
+}
+
+.footer__brand strong {
+     font-size: 34px;
+     font-weight: 500;
+}
+
+.footer__logo {
+     width: 58px;
+     height: 58px;
+     border-radius: 50%;
+     background: #050505;
+
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 4px;
+}
+
+.footer__logo span {
+     width: 6px;
+     height: 24px;
+     border-radius: 999px;
+}
+
+.footer__logo span:nth-child(1) {
+     background: #ffb000;
+}
+
+.footer__logo span:nth-child(2) {
+     background: #ff0055;
+}
+
+.footer__logo span:nth-child(3) {
+     background: #ff2b2b;
+}
+
+.footer__socials {
+     display: flex;
+     align-items: center;
+     gap: 14px;
+}
+
+.footer__socials a {
+     min-width: 58px;
+     height: 48px;
+     padding: 0 16px;
+
+     border: 1px solid rgba(255, 255, 255, 0.35);
+     border-radius: 999px;
+
+     color: #b8bfd3;
+     text-decoration: none;
+     font-size: 15px;
+     font-weight: 700;
+     line-height: 1;
+
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+
+     white-space: nowrap;
+     box-sizing: border-box;
+
+     transition: all 0.25s ease;
+}
+
+.footer__socials a:hover {
+     color: white;
+     border-color: var(--color-primary);
+     background: var(--color-primary);
+}
+
+.footer p {
+     color: #8f96aa;
+     font-size: 15px;
+}
+
+.footer__top {
+     position: absolute;
+     right: 28px;
+     top: -24px;
+
+     width: 52px;
+     height: 52px;
+
+     border: none;
+     border-radius: 50%;
+     background: #050505;
+     color: white;
+
+     font-size: 24px;
+     cursor: pointer;
+
+     transition: background 0.25s ease;
+}
+
+.footer__top:hover {
+     background: var(--color-primary);
+}
+
+@media (max-width: 800px) {
+     .footer {
+          padding: 40px 24px;
+          flex-direction: column;
+          text-align: center;
+     }
+
+     .footer__brand strong {
+          font-size: 28px;
+     }
+}

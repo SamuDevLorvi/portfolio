@@ -1,0 +1,79 @@
+.hero {
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     color: #fff;
+
+     background-image:
+          linear-gradient(
+               90deg,
+               rgba(0, 0, 0, 0.95) 0%,
+               rgba(0, 0, 0, 0.75) 50%,
+               rgba(0, 0, 0, 0.15) 100%
+          ),
+          url("/assets/hero-desktop.webp");
+
+     background-size: cover;
+     background-position: 85% 25%;
+     background-repeat: no-repeat;
+}
+
+.hero__content {
+     width: 100%;
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 120px 32px 40px;
+}
+
+.hero__subtitle {
+     margin-bottom: 28px;
+     color: #b7c4e6;
+     text-transform: uppercase;
+     letter-spacing: 8px;
+     font-size: 15px;
+     font-weight: 500;
+}
+
+.hero__title {
+     max-width: 760px;
+     font-size: clamp(44px, 7vw, 76px);
+     line-height: 1.15;
+     font-weight: 800;
+}
+
+.hero__title span {
+     color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+     .hero {
+          background-image:
+               linear-gradient(
+                    90deg,
+                    rgba(0, 0, 0, 0.98) 0%,
+                    rgba(0, 0, 0, 0.88) 55%,
+                    rgba(0, 0, 0, 0.35) 100%
+               ),
+               url("/assets/hero-mobile.webp");
+
+          background-size: cover;
+          background-position: 49% center;
+          background-repeat: no-repeat;
+     }
+
+     .hero__content {
+          padding: 110px 24px 40px;
+     }
+
+     .hero__subtitle {
+          font-size: 13px;
+          letter-spacing: 4px;
+          margin-bottom: 20px;
+     }
+
+     .hero__title {
+          max-width: 100%;
+          font-size: clamp(34px, 10vw, 52px);
+          line-height: 1.1;
+     }
+}
